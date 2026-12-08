@@ -1,4 +1,4 @@
-# Monster Sanctuary Leagcy Archipelago Client
+# Monster Sanctuary Legacy Archipelago Client
 This is a client mod for Monster Sanctuary that makes it compatible with the Archipelago Multiworld Randomizer.
 
 This mod features randomization for all items and monsters through Archipelago.
