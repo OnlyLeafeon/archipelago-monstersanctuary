@@ -1,9 +1,9 @@
-# Monster Sanctuary Archipelago Client
+# Monster Sanctuary Leagcy Archipelago Client
 This is a client mod for Monster Sanctuary that makes it compatible with the Archipelago Multiworld Randomizer.
 
 This mod features randomization for all items and monsters through Archipelago.
 
-NOTE: This mod is currently in its alpha stage. Features are likely to be broken and there will be bugs. The fastest way to report bugs is to message me (OnlyLeafeon) directly on Discord, though anyone is welcome to add issues here on github. If you can, include a screenshot of the problem as well as any error messages in the console.
+NOTE: This is the legacy version of the monster sanctuary ap it will no longer receive updates if you find any bugs they will not be fixed
 
 ## Installation
 - Must be using a PC version of Monster Sanctuary that is on the latest update
@@ -16,7 +16,7 @@ NOTE: This mod is currently in its alpha stage. Features are likely to be broken
 - To uninstall the mod, either remove/delete the `Archipelago.MonsterSanctuary` folder from the plugins folder, or rename the winhttp.dll file in the game's root directory (this will disable all mods from running)
 
 ## Generating a Multiworld
-- In order to setup a multiworld you must first install the latest version of [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/tag/0.4.3)
+- In order to setup a multiworld you must first install the latest version of [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases)
 	- When running the Archipelago setup exe you'll want to at least install the Generator and Text Client
 - After installing, run `Archipelago Launcher` and click on `Browse Files`. This will open the local file directory for your Archipelago installation.
 - Download the [yaml template file](https://github.com/OnlyLeafeon/archipelago-monstersanctuary/releases/latest/download/MonsterSanctuary.yaml) Place `MonsterSanctuary.yaml` inside the `Players` folder
