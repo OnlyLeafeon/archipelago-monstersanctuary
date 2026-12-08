@@ -62,7 +62,7 @@ namespace Archipelago.MonsterSanctuary.Client.AP
             _deathLink.OnDeathLinkReceived += (deathLinkObject) => ReceiveDeathLink(deathLinkObject);
 
             LoginResult loginResult = Session.TryConnectAndLogin(
-                "Monster Sanctuary",
+                "Monster Sanctuary Legacy",
                 slotname,
                 ItemsHandlingFlags.AllItems,
                 new Version(AP_VERSION[0], AP_VERSION[1], AP_VERSION[2]),
@@ -282,7 +282,7 @@ namespace Archipelago.MonsterSanctuary.Client.AP
 
         public static void ScoutLocations(string[] locationNames, bool scoutAsHint = false, System.Action<ScoutedItemInfo> callback = null)
         {
-            var locations = locationNames.Select(l => Session.Locations.GetLocationIdFromName("Monster Sanctuary", l));
+            var locations = locationNames.Select(l => Session.Locations.GetLocationIdFromName("Monster Sanctuary Legacy", l));
             ScoutLocations(locations.ToArray(), scoutAsHint, callback);
         }
 

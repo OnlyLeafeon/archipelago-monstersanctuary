@@ -50,7 +50,7 @@ class LocationData:
 
 
 class MonsterSanctuaryLocation(Location):
-	game: str = "Monster Sanctuary"
+	game: str = "Monster Sanctuary Legacy"
 
 	def __init__(
 			self,

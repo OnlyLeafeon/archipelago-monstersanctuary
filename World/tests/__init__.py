@@ -8,7 +8,7 @@ from test.bases import WorldTestBase
 
 
 class MonsterSanctuaryTestBase(WorldTestBase):
-    game = "Monster Sanctuary"
+    game = "Monster Sanctuary Legacy"
     player: int = 1
 
     def assert_item_can_be_placed(self, item_name, location_name):

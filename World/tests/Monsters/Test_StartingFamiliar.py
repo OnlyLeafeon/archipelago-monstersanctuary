@@ -3,7 +3,7 @@
 #
 #
 # class TestFamiliar(WorldTestBase):
-#     game = "Monster Sanctuary"
+#     game = "Monster Sanctuary Legacy"
 #     player: int = 1
 #
 #     familiar = ""

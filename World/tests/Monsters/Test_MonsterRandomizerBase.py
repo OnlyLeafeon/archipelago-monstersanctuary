@@ -7,7 +7,7 @@ from worlds.monster_sanctuary import encounters as ENCOUNTERS
 
 
 class TestMonsterRandomizerBase(WorldTestBase):
-    game = "Monster Sanctuary"
+    game = "Monster Sanctuary Legacy"
     player: int = 1
 
     def collect_pre_evolution(self, monster_name: str, state: CollectionState):

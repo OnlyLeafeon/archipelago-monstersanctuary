@@ -59,7 +59,7 @@ class RegionData:
 
 
 class MonsterSanctuaryRegion(Region):
-    game: str = "Monster Sanctuary"
+    game: str = "Monster Sanctuary Legacy"
     area: str  # Human-readable name for the area that this region is in
 
     def __init__(self, world: MultiWorld, player: int, region_name: str):

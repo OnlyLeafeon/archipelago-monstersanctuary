@@ -13,11 +13,11 @@ class TestArea(unittest.TestCase):
     # Test structure originally copied from ALttP dungeon tests
     def world_setup(self):
         self.multiworld = MultiWorld(1)
-        self.multiworld.game = {1: "Monster Sanctuary"}
+        self.multiworld.game = {1: "Monster Sanctuary Legacy"}
         self.multiworld.set_seed(None)
 
         args = Namespace()
-        for name, option in AutoWorldRegister.world_types["Monster Sanctuary"].options_dataclass.type_hints.items():
+        for name, option in AutoWorldRegister.world_types["Monster Sanctuary Legacy"].options_dataclass.type_hints.items():
             value = option.from_any(getattr(option, "default"))
             if name in self.options:
                 value = self.options[name]

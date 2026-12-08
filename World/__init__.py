@@ -53,7 +53,7 @@ def load_data():
 
 
 class MonsterSanctuaryWorld(World):
-    game = "Monster Sanctuary"
+    game = "Monster Sanctuary Legacy"
     web = MonsterSanctuaryWebWorld()
     options_dataclass = MonsterSanctuaryOptions
     options: MonsterSanctuaryOptions

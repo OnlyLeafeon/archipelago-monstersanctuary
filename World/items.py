@@ -51,7 +51,7 @@ class ItemData:
 
 
 class MonsterSanctuaryItem(Item):
-    game: str = "Monster Sanctuary"
+    game: str = "Monster Sanctuary Legacy"
     quantity: int = 1
 
     def __init__(self, player: int, id: int, name: str, classification: ItemClassification):

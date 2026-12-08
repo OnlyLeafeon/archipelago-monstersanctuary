@@ -7,7 +7,7 @@ NOTE: This mod is currently in its alpha stage. Features are likely to be broken
 
 ## Installation
 - Must be using a PC version of Monster Sanctuary that is on the latest update
-- [Download the latest version of this mod from this link.](https://github.com/Gtaray/archipelago-monstersanctuary/releases/latest/download/Monster_Sanctuary_Mod.zip)
+- [Download the latest version of this mod from this link.](https://github.com/OnlyLeafeon/archipelago-monstersanctuary/releases/latest/download/Monster_Sanctuary_Mod.zip)
 - Extract and copy the zip file into the root folder where Monster Sanctuary is located. By default it should be something like:
 `C:\Program Files (x86)\Steam\steamapps\common\Monster Sanctuary`
 	- Windows likes to place an intermediary folder when extracting zip files. Make sure that the `BepInEx` folder, `doorstop_config.ini`, and `winhttp.dll` are all located directly in the game's install folder.
@@ -19,10 +19,10 @@ NOTE: This mod is currently in its alpha stage. Features are likely to be broken
 - In order to setup a multiworld you must first install the latest version of [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/tag/0.4.3)
 	- When running the Archipelago setup exe you'll want to at least install the Generator and Text Client
 - After installing, run `Archipelago Launcher` and click on `Browse Files`. This will open the local file directory for your Archipelago installation.
-- Download the [yaml template file](https://github.com/Gtaray/archipelago-monstersanctuary/releases/latest/download/MonsterSanctuary.yaml) Place `MonsterSanctuary.yaml` inside the `Players` folder
+- Download the [yaml template file](https://github.com/OnlyLeafeon/archipelago-monstersanctuary/releases/latest/download/MonsterSanctuary.yaml) Place `MonsterSanctuary.yaml` inside the `Players` folder
 	- The yaml file needs to be edited before you can generate a game. Open the file and fill in your player name and choose the settings you want.
 	- You will also need to get the .yaml files for everyone who is joining your multiworld and place them inside
-- [Download the latest version of the .apworld file from this link.](https://github.com/Gtaray/archipelago-monstersanctuary/releases/latest/download/monster_sanctuary.apworld)
+- [Download the latest version of the .apworld file from this link.](https://github.com/OnlyLeafeon/archipelago-monstersanctuary/releases/latest/download/monster_sanctuary.apworld)
 - Place the `monster_sanctuary.apworld` file inside of `lib/worlds`. 
 - Once all of the .yaml files have been configured and placed into Players, click `Generate` in the Archipelago Launcher.
 - A .zip file will be created in the `output` folder containing information for your multiworld. In order to host your game, go to [https://archipelago.gg/uploads](https://archipelago.gg/uploads) and upload the .zip file, then click `Create New Room`.
